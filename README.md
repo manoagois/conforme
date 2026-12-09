@@ -1,9 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="conforme: lei brasileira aplicada ao seu código" src="assets/banner-light.svg" width="100%">
-  </picture>
-</p>
+<p align="center"><img alt="conforme: lei brasileira dentro do seu código" src="assets/banner.jpg" width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-0F7B5F"></a>
